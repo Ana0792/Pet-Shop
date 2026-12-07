@@ -28,7 +28,7 @@ Este projeto consiste no desenvolvimento de um site institucional e catálogo in
 - CSS3
 
 ## Estrutura do Projeto
-```text
+
 Pet-Shop
 │
 ├── index.html
@@ -42,3 +42,11 @@ Pet-Shop
 ├── img/
 │
 └── README.md
+
+Autor
+
+Ana Carolina de Proença
+
+Projeto acadêmico desenvolvido por Ana Carolina de Proença para a disciplina de Desenvolvimento Web, com foco na construção de interfaces web, estruturação de páginas e estilização com HTML e CSS.
+
+⭐ Projeto desenvolvido por Ana Carolina de Proença (Stellavy)
