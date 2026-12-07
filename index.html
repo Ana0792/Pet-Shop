@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu PETSHOP</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <a href="#" onclick="mostrarSecao('inicio')">Início</a>
+        <a href="#" onclick="mostrarSecao('produtos')">Produtos</a>
+        <a href="#" onclick="mostrarSecao('servicos')">Serviços</a>
+        <a href="#" onclick="mostrarSecao('contato')">Contato</a>
+    </div>
+
+    <div class="conteudo">
+
+        <div id="inicio">
+
+            <h1 class="titleTop">OLHA OS ANIMAIS</h1>
+
+            <div class="first">
+
+                <div class="menu">
+                    <img class="imgStamp" src="img/cachorro.jpg" alt="Cachorro">
+                    <input class="modalButton" type="button" value="Saiba mais..."
+                        onclick="openModal('cachorro')">
+                </div>
+
+                <div class="menu">
+                    <img class="imgStamp" src="img/gato.jpg" alt="Gato">
+                    <input class="modalButton" type="button" value="Saiba mais..."
+                        onclick="openModal('gato')">
+                </div>
+
+            </div>
+
+            <div class="second">
+
+                <div class="menu">
+                    <img class="imgStamp" src="img/coelho.jpg" alt="Coelho">
+                    <input class="modalButton" type="button" value="Saiba mais..."
+                        onclick="openModal('coelho')">
+                </div>
+
+                <div class="menu">
+                    <img class="imgStamp" src="img/peixe.jpg" alt="Peixe">
+                    <input class="modalButton" type="button" value="Saiba mais..."
+                        onclick="openModal('peixe')">
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="produtos" style="display:none;">
+
+            <h1>Produtos</h1>
+
+            <div class="produtos">
+
+                <div class="produto">
+                    <img src="img/racao.webp" alt="Ração">
+                    <h3>Ração Premium</h3>
+                    <p>Ração nutritiva para cães.</p>
+                    <button onclick="comprar('Ração Premium')">Comprar</button>
+                </div>
+
+                <div class="produto">
+                    <img src="img/brinquedo.webp" alt="Brinquedo">
+                    <h3>Bola para Pets</h3>
+                    <p>Brinquedo divertido para cães.</p>
+                    <button onclick="comprar('Bola para Pets')">Comprar</button>
+                </div>
+
+                <div class="produto">
+                    <img src="img/aquario.jpg" alt="Aquário">
+                    <h3>Aquário</h3>
+                    <p>Aquário decorativo para peixes.</p>
+                    <button onclick="comprar('Aquário')">Comprar</button>
+                </div>
+
+                <div class="produto">
+                    <img src="img/feno.jpg" alt="Feno">
+                    <h3>Feno para Coelhos</h3>
+                    <p>Alimento ideal para coelhos.</p>
+                    <button onclick="comprar('Feno para Coelhos')">Comprar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="servicos" style="display:none;">
+
+            <h1>Serviços</h1>
+
+            <div class="servicos">
+
+                <div class="servico">
+                    <h3>Banho e Tosa</h3>
+                    <img src="img/banho.webp" alt="">
+                    <p>Cuidados completos para cães e gatos.</p>
+                    <button onclick="agendar('Banho e Tosa')">Agendar</button>
+                </div>
+
+                <div class="servico">
+                    <h3>Consulta Veterinária</h3>
+                    <img src="img/consulta.jpg" alt="">
+                    <p>Acompanhamento da saúde do seu pet.</p>
+                    <button onclick="agendar('Consulta Veterinária')">Agendar</button>
+                </div>
+
+                <div class="servico">
+                    <h3>Hospedagem</h3>
+                    <img src="img/hospedagem.jpg" alt="">
+                    <p>Seu animal seguro enquanto você viaja.</p>
+                    <button onclick="agendar('Hospedagem')">Agendar</button>
+                </div>
+
+                <div class="servico">
+                    <h3>Limpeza de Aquário</h3>
+                    <img src="img/limpeza.webp" alt="">
+                    <p>Manutenção especializada.</p>
+                    <button onclick="agendar('Limpeza de Aquário')">Agendar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="contato" style="display:none;">
+
+            <h1>Contato</h1>
+
+            <form onsubmit="return validarFormulario()">
+
+                <label>Nome:</label>
+                <input type="text" id="nome">
+
+                <label>E-mail:</label>
+                <input type="email" id="email">
+
+                <label>Telefone:</label>
+                <input type="tel" id="telefone">
+
+                <input type="submit" value="Enviar">
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div id="knowMore" class="modal">
+
+        <span class="topright" onclick="closeModal()">X</span>
+
+        <h2 id="txt1"></h2>
+
+        <p id="txt2"></p>
+
+        <p id="txt3"></p>
+
+    </div>
+
+    <script src="script/scripts.js"></script>
+
+</body>
+
+</html>
