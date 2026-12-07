@@ -28,7 +28,7 @@ Este projeto consiste no desenvolvimento de um site institucional e catálogo in
 - CSS3
 
 ## Estrutura do Projeto
-
+```text
 Pet-Shop
 │
 ├── index.html
@@ -42,7 +42,7 @@ Pet-Shop
 ├── img/
 │
 └── README.md
-
+```
 Autor
 
 Ana Carolina de Proença
